@@ -4,17 +4,17 @@
   "averageCostUsd": 276.6,
   "costUsd": 276.6,
   "profitUsd": 0.9199999999998454,
-  "valueCny": 7369.546796,
+  "valueCny": 7369.989724,
   "maxDrawdownUsd": -246.12,
   "quote": {
     "price": 276.83,
     "change": 2.48,
     "changePercent": 0.904,
-    "timestamp": "2026-12-03T21:42:07.279Z"
+    "timestamp": "2026-12-04T11:11:07.903Z"
   },
   "fx": {
-    "usdCny": 6.6553,
-    "date": "2026-12-03"
+    "usdCny": 6.6557,
+    "date": "2026-12-04"
   },
   "holdingsDate": "2026-09-10",
   "totalHoldings": 109,
@@ -655,9 +655,9 @@
       "date": "2026-12-04",
       "priceUsd": 276.83,
       "valueUsd": 1107.32,
-      "valueCny": 7369.546796,
+      "valueCny": 7369.989724,
       "dailyPnlUsd": 6.720000000000027,
-      "dailyPnlCny": 44.723616000000185,
+      "dailyPnlCny": 44.726304000000184,
       "cumulativePnlUsd": 0.9199999999998454,
       "rate": 0.6105760494275875
     }
@@ -699,5 +699,5 @@
       "progressPct": 94.1052
     }
   ],
-  "updatedAt": "2026-12-03T21:42:07.279Z"
+  "updatedAt": "2026-12-04T11:11:07.903Z"
 }
