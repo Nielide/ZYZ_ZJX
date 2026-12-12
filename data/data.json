@@ -3,18 +3,18 @@
   "shares": 4,
   "averageCostUsd": 276.6,
   "costUsd": 276.6,
-  "profitUsd": -64.36000000000013,
-  "valueCny": 6952.699288,
+  "profitUsd": -51.51999999999998,
+  "valueCny": 7039.952656000001,
   "maxDrawdownUsd": -246.12,
   "quote": {
-    "price": 260.51,
-    "change": -8.66,
-    "changePercent": -3.2173,
-    "timestamp": "2026-12-11T11:42:29.024Z"
+    "price": 263.72,
+    "change": 3.21,
+    "changePercent": 1.2322,
+    "timestamp": "2026-12-12T11:55:56.395Z"
   },
   "fx": {
-    "usdCny": 6.6722,
-    "date": "2026-12-11"
+    "usdCny": 6.6737,
+    "date": "2026-12-12"
   },
   "holdingsDate": "2026-09-10",
   "totalHoldings": 109,
@@ -710,44 +710,54 @@
       "dailyPnlCny": -231.12500800000066,
       "cumulativePnlUsd": -64.36000000000013,
       "rate": -3.2172976186053512
+    },
+    {
+      "date": "2026-12-12",
+      "priceUsd": 263.72,
+      "valueUsd": 1054.88,
+      "valueCny": 7039.952656000001,
+      "dailyPnlUsd": 12.840000000000146,
+      "dailyPnlCny": 85.69030800000097,
+      "cumulativePnlUsd": -51.51999999999998,
+      "rate": 1.232198380100586
     }
   ],
   "drawdown": [
     {
       "symbol": "QQQM",
       "high": 312.76,
-      "current": 260.51,
-      "distance": 16.7061,
-      "progressPct": 83.29390000000001
+      "current": 263.72,
+      "distance": 15.6798,
+      "progressPct": 84.3202
     },
     {
       "symbol": "NVDA",
       "high": 239.24,
-      "current": 125.57,
-      "distance": 47.513,
-      "progressPct": 52.487
+      "current": 127.53,
+      "distance": 46.6937,
+      "progressPct": 53.3063
     },
     {
       "symbol": "MSFT",
       "high": 555.8,
-      "current": 441.6,
-      "distance": 20.547,
-      "progressPct": 79.453
+      "current": 439.91,
+      "distance": 20.851,
+      "progressPct": 79.149
     },
     {
       "symbol": "GOOGL",
       "high": 402.38,
-      "current": 271.98,
-      "distance": 32.4072,
-      "progressPct": 67.5928
+      "current": 268.85,
+      "distance": 33.185,
+      "progressPct": 66.815
     },
     {
       "symbol": "AMZN",
       "high": 274.99,
-      "current": 249.89,
-      "distance": 9.1276,
-      "progressPct": 90.8724
+      "current": 252.39,
+      "distance": 8.2185,
+      "progressPct": 91.7815
     }
   ],
-  "updatedAt": "2026-12-11T11:42:29.024Z"
+  "updatedAt": "2026-12-12T11:55:56.395Z"
 }
